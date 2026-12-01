@@ -1,8 +1,11 @@
 # C++
 out/
-.vs/
 app/assets/models/*
 !app/assets/models/.gitkeep
+
+# IDEs
+.vs/
+.vscode/
 
 # Checkpoint files
 models/*
